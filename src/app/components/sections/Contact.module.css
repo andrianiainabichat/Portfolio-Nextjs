@@ -1,0 +1,477 @@
+/* Contact.module.css */
+
+.contact {
+    padding: clamp(80px, 10vw, 120px) 0;
+    background: radial-gradient(circle at top right, #111, var(--black));
+    position: relative;
+  }
+  
+  .subtitle {
+    text-align: center;
+    color: var(--text-gray);
+    max-width: 600px;
+    margin: -10px auto 60px;
+    line-height: 1.6;
+  }
+  
+  .contactContent {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    align-items: start;
+  }
+  
+  /* --- Bloc Info (Gauche) --- */
+  .contactInfo {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    padding: 40px;
+    border-radius: 30px;
+  }
+  
+  .infoTitle {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    color: var(--white);
+    margin-bottom: 15px;
+  }
+  
+  .infoDescription {
+    color: var(--text-gray);
+    margin-bottom: 35px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  
+  .infoList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .infoItem {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    background: rgba(197, 163, 106, 0.03);
+    border-radius: 18px;
+    border: 1px solid rgba(197, 163, 106, 0.05);
+    transition: 0.3s ease;
+  }
+  
+  .infoItem:hover {
+    border-color: var(--primary-red);
+    transform: translateX(10px);
+    background: rgba(197, 163, 106, 0.08);
+  }
+  
+  .infoIcon {
+    width: 50px;
+    height: 50px;
+    background: var(--primary-red);
+    color: var(--black);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+  }
+  
+  .infoContent h4 {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    margin-bottom: 2px;
+  }
+  
+  .infoContent p, .infoContent a {
+    color: var(--white);
+    font-weight: 500;
+    text-decoration: none;
+    word-break: break-all;
+  }
+  
+  /* --- Formulaire (Droite) --- */
+  .formWrapper {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    padding: 40px;
+    border-radius: 30px;
+  }
+  
+  .formTitle {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    color: var(--white);
+    margin-bottom: 30px;
+  }
+  
+  .contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .formRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .formGroup label {
+    color: var(--white);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .formGroup label i {
+    color: var(--primary-red);
+  }
+  
+  .formGroup input, .formGroup textarea {
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(197, 163, 106, 0.15);
+    border-radius: 12px;
+    color: var(--white);
+    transition: 0.3s;
+  }
+  
+  .formGroup input:focus, .formGroup textarea:focus {
+    outline: none;
+    border-color: var(--primary-red);
+    background: rgba(255, 255, 255, 0.06);
+  }
+  
+  /* --- Boutons & Social --- */
+  .submitButton {
+    background: var(--primary-red);
+    color: var(--black);
+    padding: 18px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+  }
+  
+  .submitButton:hover {
+    background: var(--white);
+    transform: translateY(-5px);
+  }
+  
+  /* --- Social Links (Agrandis et centralisés) --- */
+.socialSection {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(197, 163, 106, 0.1);
+    text-align: center; /* Centralise le titre et les liens */
+  }
+  
+  .socialTitle {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--white);
+    margin-bottom: 25px;
+  }
+  
+  .socialLinks {
+    display: flex;
+    justify-content: center; /* Centre les icônes horizontalement */
+    gap: 25px; /* Espace plus large entre les icônes */
+  }
+  
+  .socialLink {
+    width: 60px;  /* Taille agrandie */
+    height: 60px; /* Taille agrandie */
+    background: rgba(197, 163, 106, 0.05);
+    border: 1px solid rgba(197, 163, 106, 0.2);
+    color: var(--primary-red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem; /* Icônes plus grandes */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+  
+  .socialLink:hover {
+    background: var(--primary-red);
+    color: var(--black);
+    transform: translateY(-10px) scale(1.1); /* Animation de saut */
+    box-shadow: 0 10px 20px rgba(197, 163, 106, 0.2);
+  }
+  
+  /* --- Info Content (Email en bas du titre) --- */
+  .infoItem {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 20px;
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    transition: 0.3s ease;
+  }
+  
+  .infoContent {
+    display: flex;
+    flex-direction: column; /* Force l'alignement vertical (Titre en haut, Valeur en bas) */
+    gap: 4px;
+  }
+  
+  .infoContent h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--primary-red); /* Titre en Or pour bien séparer */
+    margin: 0;
+  }
+  
+  .infoContent p, 
+  .infoContent a {
+    color: var(--white);
+    font-size: 1.05rem;
+    font-weight: 500;
+    text-decoration: none;
+    margin: 0;
+  }
+  
+  .statusMessage {
+    padding: 15px;
+    background: rgba(34, 197, 94, 0.1);
+    color: #22c55e;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  /* --- RESPONSIVE --- */
+  
+  @media (max-width: 1024px) {
+    .contactContent {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .formRow {
+      grid-template-columns: 1fr;
+    }
+    
+    .contactInfo, .formWrapper {
+      padding: 30px 20px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .socialLinks {
+      gap: 15px;
+    }
+    
+    .socialLink {
+      width: 50px;
+      height: 50px;
+      font-size: 1.5rem;
+    }
+    
+    .infoContent p, 
+    .infoContent a {
+      font-size: 0.95rem; /* Réduit un peu la taille du texte sur petit écran */
+    }
+  }
+
+  /* Conteneur principal du formulaire */
+.formWrapper {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    border-radius: 30px;
+    padding: 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Effet de lueur dorée discrète en arrière-plan */
+  .formWrapper::after {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle, rgba(197, 163, 106, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  
+  .formTitle {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    color: var(--white);
+    margin-bottom: 35px;
+    position: relative;
+  }
+  
+  /* Structure du formulaire */
+  .contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  /* Supprime la grille à 2 colonnes pour tout aligner verticalement */
+.formRow {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Garde le même espacement que le reste du formulaire */
+  }
+  
+  /* Optionnel : Assurez-vous que le formulaire parent a un espacement cohérent */
+  .contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  /* Ajustement pour que les inputs prennent bien toute la largeur */
+  .formGroup input,
+  .formGroup textarea {
+    width: 100%;
+  }
+  
+  .formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  /* Labels stylisés */
+  .formGroup label {
+    color: var(--white); /* Utilisation de l'Or */
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 5px;
+  }
+  
+  .formGroup label i {
+    font-size: 1.1rem;
+  }
+  
+  /* Design des champs de saisie */
+  .formGroup input,
+  .formGroup textarea {
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(197, 163, 106, 0.15);
+    border-radius: 15px;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .formGroup input:hover,
+  .formGroup textarea:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(197, 163, 106, 0.3);
+  }
+  
+  .formGroup input:focus,
+  .formGroup textarea:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.07);
+    border-color: var(--primary-red);
+    box-shadow: 0 0 20px rgba(197, 163, 106, 0.1);
+    transform: translateY(-2px);
+  }
+  
+  /* Bouton Envoyer Premium */
+  .submitButton {
+    margin-top: 10px;
+    padding: 20px;
+    background: var(--primary-red); /* Or */
+    color: var(--black);
+    border: none;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(197, 163, 106, 0.2);
+  }
+  
+  .submitButton:hover {
+    background: var(--accent-red);
+    color: var(--black);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(197, 163, 106, 0.4);
+  }
+  
+  .submitButton i {
+    font-size: 1.2rem;
+    transition: transform 0.4s ease;
+  }
+  
+  .submitButton:hover i {
+    transform: translate(5px, -5px);
+  }
+  
+  /* Message de succès */
+  .statusMessage {
+    padding: 15px 20px;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    border-radius: 12px;
+    color: #22c55e;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: slideIn 0.4s ease-out;
+  }
+  
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 768px) {
+    .formWrapper {
+      padding: 30px 20px;
+    }
+    
+    .formRow {
+      grid-template-columns: 1fr;
+    }
+    
+    .formTitle {
+      font-size: 1.6rem;
+      text-align: center;
+    }
+  }

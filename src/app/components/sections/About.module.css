@@ -1,0 +1,377 @@
+/* About.module.css */
+
+.about {
+    padding: 120px 0;
+    background: var(--black);
+    position: relative;
+  }
+  
+  .aboutContent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 60px;
+  }
+  
+  /* --- Cartes Style Premium --- */
+  .infoCard, .educationCard, .skillsCard, .highlightsCard {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    border-radius: 24px;
+    padding: 40px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+  
+  .infoCard:hover, .educationCard:hover, .skillsCard:hover {
+    border-color: var(--primary-red);
+    transform: translateY(-8px);
+    background: rgba(197, 163, 106, 0.05);
+  }
+  
+  .cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(197, 163, 106, 0.1);
+  }
+  
+  .cardHeader i {
+    font-size: 2rem;
+    color: var(--primary-red);
+  }
+  
+  .cardHeader h3 {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    color: var(--white);
+    letter-spacing: 1px;
+  }
+  
+  /* --- Liste d'informations (Profil) --- */
+  .infoList {
+    display: grid;
+    gap: 20px;
+  }
+  
+  .infoItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+  }
+  
+  .infoItem:hover {
+    border-color: rgba(197, 163, 106, 0.3);
+    background: rgba(197, 163, 106, 0.08);
+  }
+  
+  .infoItem i {
+    font-size: 1.4rem;
+    color: var(--primary-red);
+  }
+  
+  .infoLabel {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--text-gray);
+    letter-spacing: 1px;
+  }
+  
+  .infoValue {
+    color: var(--white);
+    font-weight: 500;
+    word-break: break-all;
+  }
+  
+  /* --- Formation (Timeline style) --- */
+  .educationItem {
+    display: flex;
+    gap: 25px;
+    position: relative;
+  }
+  
+  .eduIcon {
+    width: 54px;
+    height: 54px;
+    background: var(--primary-red);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--black);
+    font-size: 1.5rem;
+  }
+  
+  .schoolName {
+    color: var(--primary-red);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 5px 0;
+  }
+  
+  .eduMeta {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+  }
+  
+  .eduYear, .eduLocation {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  /* --- Compétences (Grid moderne) --- */
+  .skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 15px;
+  }
+  
+  .skillItem {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+  }
+  
+  .skillItem:hover {
+    background: var(--primary-red);
+    transform: scale(1.05);
+  }
+  
+  .skillItem:hover .skillName, .skillItem:hover i {
+    color: var(--black);
+  }
+  
+  .skillInfo i {
+    font-size: 2rem;
+    color: var(--primary-red);
+    transition: 0.3s;
+  }
+  
+  .skillName {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--white);
+  }
+  
+  /* --- Highlights Grid --- */
+  .highlightsCard {
+    background: transparent;
+    border: none;
+    padding: 0;
+  }
+  
+  .highlightsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .highlightItem {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+  }
+  
+  .highlightItem:hover {
+    background: rgba(197, 163, 106, 0.05);
+    border-color: var(--primary-red);
+  }
+  
+  .highlightIcon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 15px;
+    background: rgba(197, 163, 106, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-red);
+    font-size: 1.5rem;
+  }
+  
+  /* --- Responsive --- */
+  @media (max-width: 1024px) {
+    .aboutContent {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .highlightsGrid {
+      grid-template-columns: 1fr;
+    }
+    .skillsGrid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* 1. Augmenter l'espace entre la colonne de gauche et de droite */
+.aboutContent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px; /* Passage de 40px à 60px pour plus de respiration */
+    margin-top: 60px;
+  }
+  
+  /* 2. Augmenter l'espace vertical entre les cartes d'une même colonne */
+  .aboutLeft,
+  .aboutRight {
+    display: flex;
+    flex-direction: column;
+    gap: 50px; /* Passage de 30px à 50px pour bien séparer Profil, Formation et Skills */
+  }
+  
+  /* 3. Ajouter une marge interne plus généreuse dans les cartes */
+  .infoCard, 
+  .educationCard, 
+  .skillsCard, 
+  .highlightsCard {
+    padding: 50px; /* Plus d'espace blanc à l'intérieur des cartes pour le luxe */
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(197, 163, 106, 0.1);
+    border-radius: 30px; /* Coins un peu plus arrondis pour la modernité */
+    transition: all 0.4s ease;
+  }
+  
+  /* 4. Ajuster la grille des points forts (Highlights) pour qu'ils ne soient pas collés */
+  .highlightsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px; /* Espace entre les 4 petits blocs de highlights */
+  }
+  
+  /* --- Base Responsive --- */
+.aboutContent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(30px, 5vw, 60px); /* Espace fluide selon la taille de l'écran */
+    margin-top: 60px;
+  }
+  
+  /* --- Ajustements Tablettes (Laptops) --- */
+  @media (max-width: 1100px) {
+    .aboutContent {
+      grid-template-columns: 1fr; /* On passe sur une seule colonne */
+      gap: 40px;
+    }
+  
+    .aboutLeft, .aboutRight {
+      gap: 40px;
+    }
+  }
+  
+  /* --- Ajustements Tablettes Verticales --- */
+  @media (max-width: 768px) {
+    .about {
+      padding: 80px 0;
+    }
+  
+    .infoCard, .educationCard, .skillsCard, .highlightsCard {
+      padding: clamp(25px, 5vw, 40px);
+      border-radius: 20px;
+    }
+  
+    .cardHeader h3 {
+      font-size: 1.35rem;
+    }
+  
+    .highlightsGrid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+  
+    .skillsGrid {
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+  }
+  
+  /* --- Ajustements Mobiles (Smartphones) --- */
+  @media (max-width: 480px) {
+    .about {
+      padding: 60px 0;
+    }
+  
+    .cardHeader {
+      flex-direction: row;
+      align-items: center;
+      gap: 12px;
+    }
+  
+    /* On empile les éléments de formation */
+    .educationItem {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .eduIcon {
+      width: 45px;
+      height: 45px;
+      font-size: 1.2rem;
+    }
+  
+    /* Les badges de compétences plus petits pour tenir à 2 par ligne */
+    .skillsGrid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+  
+    .skillItem {
+      padding: 12px;
+    }
+  
+    .skillInfo i {
+      font-size: 1.5rem;
+    }
+  
+    /* Les highlights passent en une seule colonne sur mobile */
+    .highlightsGrid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  
+    .infoItem {
+      padding: 12px;
+    }
+  
+    .infoValue {
+      font-size: 0.9rem; /* Évite que les emails trop longs ne cassent le design */
+    }
+  
+    .eduMeta {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+  
+  /* --- Gestion des écrans très larges (Ultra-wide) --- */
+  @media (min-width: 1600px) {
+    .aboutContent {
+      max-width: 1400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }

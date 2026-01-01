@@ -1,0 +1,58 @@
+.navLinks {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+  }
+  
+  .scrollToTop {
+    width: 55px;
+    height: 55px;
+    /* Dégradé doré prestigieux */
+    background: linear-gradient(135deg, var(--primary-red) 0%, #b8860b 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    /* Couleur de l'icône en noir pour un meilleur contraste sur l'or */
+    color: var(--black);
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Ombre dorée diffuse */
+    box-shadow: 0 10px 25px rgba(197, 163, 106, 0.3);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: fadeInUp 0.5s ease;
+  }
+  
+  .scrollToTop:active {
+    transform: translateY(-2px) scale(0.95);
+  }
+  
+  /* Animation d'apparition */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 768px) {
+    .navLinks {
+      bottom: 20px;
+      right: 20px;
+    }
+    
+    .scrollToTop {
+      width: 50px;
+      height: 50px;
+      font-size: 1.3rem;
+      /* On réduit l'ombre sur mobile pour plus de clarté */
+      box-shadow: 0 8px 20px rgba(197, 163, 106, 0.25);
+    }
+  }
